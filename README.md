@@ -1,2 +1,2 @@
 # be-apocalypse
-a mysterious infection has spreaded
+a mysterious infection has spread
